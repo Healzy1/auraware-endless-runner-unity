@@ -2,6 +2,7 @@
 
 Jogo arcade 2D do gênero *endless runner* desenvolvido em **Unity 6 (`6000.0.60f1`) + C#**, projetado para rodar tanto em **PC (teclado)** quanto em **Mobile (Android/iOS por toque)**, com foco em performance de runtime (**Object Pooling**), arquitetura orientada a eventos em C#, feedback visual/sonoro e fluxo completo de interface.
 
+> **Contexto do Projeto:** Desenvolvido como um **MVP funcional em apenas 1 semana** para uma disciplina de **Empreendedorismo** da graduação, na qual a equipe decidiu propor um produto de *gamedev*. O gênero *endless runner 2D* foi escolhido estrategicamente pelo escopo enxuto, permitindo entregar um protótipo completo, jogável em PC/Mobile e integrado com fluxo de monetização (`Unity Ads`) dentro do prazo curto.  
 > **Meu Papel & Créditos:** Minha atuação neste projeto foi **exclusivamente programação C# e desenvolvimento/integração na Unity** (Object Pooling para obstáculos e efeitos, progressão de dificuldade, física e controles PC/Mobile, eventos C#, integração de animações, UI, áudio e Unity Ads). **Não fui responsável pela arte 2D nem pela trilha sonora** — veja os créditos completos abaixo.
 
 ---
